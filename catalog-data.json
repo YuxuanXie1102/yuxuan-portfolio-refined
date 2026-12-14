@@ -1,0 +1,1319 @@
+[
+  {
+    "id": "explore-stays",
+    "title": "Explore Stays",
+    "label": "Explore Stays",
+    "visual": "catalog",
+    "category": "digital",
+    "type": "Mobile experience · UI / UX",
+    "desc": "A stay-discovery interface that connects the feel of a neighbourhood with practical needs, from budget and room type to nearby places.",
+    "lead": "A stay-discovery interface that connects the feel of a neighbourhood with practical needs, from budget and room type to nearby places.",
+    "overview": "A stay-discovery interface that connects the feel of a neighbourhood with practical needs, from budget and room type to nearby places.",
+    "role": "Figma · Interface design · Prototyping",
+    "process": "",
+    "outcome": "",
+    "cover": "assets/projects/catalog/explore-home.webp",
+    "url": "https://www.figma.com/design/YWVKLDNb67FP26OeXzODMp/Untitled",
+    "sourceUrl": "https://www.figma.com/design/YWVKLDNb67FP26OeXzODMp/Untitled",
+    "tools": "Figma · Interface design · Prototyping",
+    "sections": [
+      {
+        "label": [
+          "Search & discovery",
+          "搜索与探索"
+        ],
+        "title": [
+          "A place that fits the way you travel.",
+          "找到适合你旅行方式的住宿。"
+        ],
+        "body": [
+          "The entry screen groups stays into curated collections and quick trips. Instead of asking people to compare every listing at once, it introduces destinations through photographs, prices and ratings. The prototype then moves into a destination-specific search.",
+          "入口用精选集合和短途旅行组织住宿。照片、价格与评分共同提供第一轮判断依据，再进入目的地的具体搜索。"
+        ],
+        "media": [
+          {
+            "src": "assets/projects/catalog/explore-home.webp",
+            "caption": [
+              "Curated collections and quick-trip discovery.",
+              "精选住宿与短途旅行入口。"
+            ]
+          }
+        ]
+      },
+      {
+        "label": [
+          "Filtering",
+          "筛选"
+        ],
+        "title": [
+          "Turn preferences into a search path.",
+          "让偏好形成明确的搜索路径。"
+        ],
+        "body": [
+          "Five groups organise the filters: price range, building basics, neighbourhood style, nearby institutions and essential utilities. Configured labels make it possible to review which groups have been set before applying the results.",
+          "筛选分为价格、建筑与房间、街区风格、周边设施和基本配置五组。配置状态让用户在应用结果前检查哪些条件已经设置。"
+        ],
+        "media": [
+          {
+            "src": "assets/projects/catalog/explore-filters.webp",
+            "caption": [
+              "Filter groups with visible configuration states.",
+              "具有可见配置状态的筛选分组。"
+            ]
+          }
+        ]
+      },
+      {
+        "label": [
+          "Results & detail",
+          "结果与详情"
+        ],
+        "title": [
+          "Compare location, then look closer.",
+          "先比较位置，再查看细节。"
+        ],
+        "body": [
+          "Map prices and a listing card connect geographic context with the next action. The detail screen expands into capacity, amenities, nearby places and host information. These are prototype screens; the portfolio does not present them as a live booking service.",
+          "地图价格与房源卡片把地理信息和下一步操作联系起来。详情进一步展示入住容量、配置、周边设施与房东信息。这些是界面原型，并非已上线的预订服务。"
+        ],
+        "media": [
+          {
+            "src": "assets/projects/catalog/explore-results.webp",
+            "caption": [
+              "Map and listing results.",
+              "地图与房源结果。"
+            ]
+          },
+          {
+            "src": "assets/projects/catalog/explore-detail.webp",
+            "caption": [
+              "Amenities, nearby places and host information.",
+              "配置、附近设施与房东信息。"
+            ]
+          }
+        ]
+      }
+    ],
+    "zh": {
+      "title": "Explore Stays",
+      "type": "移动体验 · UI / UX",
+      "desc": "将街区氛围与实际住宿需求结合起来的移动端探索体验，从预算、房型到周边设施，逐步缩小选择范围。",
+      "lead": "将街区氛围与实际住宿需求结合起来的移动端探索体验，从预算、房型到周边设施，逐步缩小选择范围。",
+      "overview": "将街区氛围与实际住宿需求结合起来的移动端探索体验，从预算、房型到周边设施，逐步缩小选择范围。",
+      "role": "Figma · Interface design · Prototyping",
+      "process": "",
+      "outcome": ""
+    }
+  },
+  {
+    "id": "childhelp",
+    "title": "Childhelp",
+    "label": "Childhelp",
+    "visual": "catalog",
+    "category": "digital",
+    "type": "Website redesign · Visual hierarchy",
+    "desc": "An educational website redesign connecting a difficult social issue with clear paths to learn, seek support and contribute.",
+    "lead": "An educational website redesign connecting a difficult social issue with clear paths to learn, seek support and contribute.",
+    "overview": "An educational website redesign connecting a difficult social issue with clear paths to learn, seek support and contribute.",
+    "role": "Figma · Web design · Visual hierarchy",
+    "process": "",
+    "outcome": "",
+    "cover": "assets/projects/catalog/childhelp-final.webp",
+    "url": "https://www.figma.com/design/JRx9EZj6YDu1i5DVL4sksk/Untitled?node-id=15-371",
+    "sourceUrl": "https://www.figma.com/design/JRx9EZj6YDu1i5DVL4sksk/Untitled?node-id=15-371",
+    "tools": "Figma · Web design · Visual hierarchy",
+    "sections": [
+      {
+        "label": [
+          "Communication",
+          "信息表达"
+        ],
+        "title": [
+          "A serious message, with a clear next step.",
+          "严肃的信息，也需要清楚的下一步。"
+        ],
+        "body": [
+          "The opening message establishes the emotional context. The long-form page then moves through impact, the issue, prevention and ways to contribute. Help and donation remain distinct navigation actions.",
+          "开场建立情感语境，长页面随后依次展开影响、议题、预防与参与方式。寻求帮助与捐赠被保留为不同的导航操作。"
+        ],
+        "media": []
+      },
+      {
+        "label": [
+          "Final design",
+          "最终设计"
+        ],
+        "title": [
+          "One page, several ways to take part.",
+          "一个页面，多种参与方式。"
+        ],
+        "body": [
+          "This is the confirmed Template version. Contrasting photographic sections, larger impact figures and quieter supporting text create a hierarchy across the page. Statistics and service claims shown within the mockup belong to the educational design artifact.",
+          "这里展示已确认的 Template 定稿。摄影区块、较大的影响数字与相对安静的辅助文字建立整页层级。原稿中的统计与服务描述作为课程设计画面展示。"
+        ],
+        "media": [
+          {
+            "src": "assets/projects/catalog/childhelp-final.webp",
+            "caption": [
+              "Confirmed final design: Template frame.",
+              "确认的最终设计：Template frame。"
+            ]
+          }
+        ]
+      }
+    ],
+    "zh": {
+      "title": "Childhelp",
+      "type": "网站重设计 · 视觉层级",
+      "desc": "通过清楚的信息层级，将严肃的社会议题与了解、寻求帮助和参与支持的路径联系起来。",
+      "lead": "通过清楚的信息层级，将严肃的社会议题与了解、寻求帮助和参与支持的路径联系起来。",
+      "overview": "通过清楚的信息层级，将严肃的社会议题与了解、寻求帮助和参与支持的路径联系起来。",
+      "role": "Figma · Web design · Visual hierarchy",
+      "process": "",
+      "outcome": ""
+    }
+  },
+  {
+    "id": "rednote",
+    "title": "Rednote",
+    "label": "Rednote",
+    "visual": "catalog",
+    "category": "digital",
+    "type": "Feature concept · Content control",
+    "desc": "A filtering concept for Rednote that separates precise exclusions, focused browsing and context-sensitive privacy into three understandable modes.",
+    "lead": "A filtering concept for Rednote that separates precise exclusions, focused browsing and context-sensitive privacy into three understandable modes.",
+    "overview": "A filtering concept for Rednote that separates precise exclusions, focused browsing and context-sensitive privacy into three understandable modes.",
+    "role": "Figma · Feature design · Prototyping",
+    "process": "",
+    "outcome": "",
+    "cover": "assets/projects/catalog/rednote-modes.webp",
+    "url": "https://www.figma.com/design/arFCHWAbgz2WBvtMYhlDRr/Untitled",
+    "sourceUrl": "https://www.figma.com/design/arFCHWAbgz2WBvtMYhlDRr/Untitled",
+    "tools": "Figma · Feature design · Prototyping",
+    "sections": [
+      {
+        "label": [
+          "Feature structure",
+          "功能结构"
+        ],
+        "title": [
+          "More control over what appears.",
+          "让用户更能控制看到的内容。"
+        ],
+        "body": [
+          "The concept places Intelligent Filtering in settings, with three modes and visible activation states. Each mode expresses a different intention rather than relying on one broad block list.",
+          "概念在设置中加入智能筛选，并展示三种模式及启用状态。每种模式对应不同意图，而非把所有需求挤进一个屏蔽列表。"
+        ],
+        "media": [
+          {
+            "src": "assets/projects/catalog/rednote-modes.webp",
+            "caption": [
+              "Precision, Focus and Privacy modes.",
+              "精确、专注与隐私三种模式。"
+            ]
+          }
+        ]
+      },
+      {
+        "label": [
+          "Rules & exceptions",
+          "规则与例外"
+        ],
+        "title": [
+          "Block a topic without losing the exception.",
+          "屏蔽主题，同时保留例外。"
+        ],
+        "body": [
+          "Precision Filter pairs a blocked topic with a keep exception and a text field for further detail. Focus Filter uses a parallel structure for a less distracting feed. These screens describe a feature proposal rather than a deployed recommendation algorithm.",
+          "精确筛选将屏蔽主题、保留例外与补充说明放在一起。专注筛选采用相似结构，服务于减少干扰的浏览。这些画面是功能提案，并非已部署的推荐算法。"
+        ],
+        "media": [
+          {
+            "src": "assets/projects/catalog/rednote-precision.webp",
+            "caption": [
+              "A blocked topic, a keep exception and a written rule.",
+              "屏蔽主题、保留例外与文字规则。"
+            ]
+          },
+          {
+            "src": "assets/projects/catalog/rednote-focus.webp",
+            "caption": [
+              "Focus Filter configuration.",
+              "专注筛选配置。"
+            ]
+          }
+        ]
+      },
+      {
+        "label": [
+          "Context",
+          "使用情境"
+        ],
+        "title": [
+          "Let privacy depend on the situation.",
+          "让隐私模式响应使用情境。"
+        ],
+        "body": [
+          "Privacy Filter adds a When condition before its content rules. The demonstrated example changes the rule outside home Wi-Fi, making the trigger explicit alongside exclusions and exceptions.",
+          "隐私筛选在内容规则前加入 When 条件。示例以离开家庭 Wi-Fi 为触发条件，将触发时机、排除项和例外一起说明。"
+        ],
+        "media": [
+          {
+            "src": "assets/projects/catalog/rednote-privacy.webp",
+            "caption": [
+              "A context-triggered privacy rule.",
+              "由情境触发的隐私规则。"
+            ]
+          }
+        ]
+      }
+    ],
+    "zh": {
+      "title": "Rednote",
+      "type": "功能概念 · 内容控制",
+      "desc": "为小红书设计的内容筛选概念，将精确排除、专注浏览与情境隐私分为三种模式。",
+      "lead": "为小红书设计的内容筛选概念，将精确排除、专注浏览与情境隐私分为三种模式。",
+      "overview": "为小红书设计的内容筛选概念，将精确排除、专注浏览与情境隐私分为三种模式。",
+      "role": "Figma · Feature design · Prototyping",
+      "process": "",
+      "outcome": ""
+    }
+  },
+  {
+    "id": "storyland",
+    "title": "StoryLand",
+    "label": "StoryLand",
+    "visual": "catalog",
+    "category": "digital",
+    "type": "Deceptive UX patterns · Design study",
+    "desc": "The Dark Side of UX: a subscription-flow study exploring how interface choices can influence a user’s decisions.",
+    "lead": "The Dark Side of UX: a subscription-flow study exploring how interface choices can influence a user’s decisions.",
+    "overview": "The Dark Side of UX: a subscription-flow study exploring how interface choices can influence a user’s decisions.",
+    "role": "UX research · Mobile interface concept",
+    "process": "",
+    "outcome": "",
+    "cover": null,
+    "url": "#project/storyland",
+    "sourceUrl": null,
+    "tools": "UX research · Mobile interface concept",
+    "sections": [
+      {
+        "label": [
+          "Project focus",
+          "项目主题"
+        ],
+        "title": [
+          "The dark side of UX.",
+          "UX 的另一面。"
+        ],
+        "body": [
+          "StoryLand is a coursework study of deceptive UX patterns in a mobile subscription journey. It examines the relationship between a service’s desired conversion and the choices a person can understand and make.",
+          "StoryLand 是围绕移动订阅流程的欺骗性 UX 模式课程研究，关注服务的转化目标与用户能够理解、作出的选择之间的关系。"
+        ],
+        "media": []
+      }
+    ],
+    "zh": {
+      "title": "StoryLand",
+      "type": "欺骗性 UX 模式 · 设计研究",
+      "desc": "The Dark Side of UX：以订阅流程为对象，探索界面选择如何影响用户决策。",
+      "lead": "The Dark Side of UX：以订阅流程为对象，探索界面选择如何影响用户决策。",
+      "overview": "The Dark Side of UX：以订阅流程为对象，探索界面选择如何影响用户决策。",
+      "role": "UX research · Mobile interface concept",
+      "process": "",
+      "outcome": ""
+    }
+  },
+  {
+    "id": "sunk-cost",
+    "title": "The Sunk Cost Fallacy",
+    "label": "The Sunk Cost Fallacy",
+    "visual": "catalog",
+    "category": "creative",
+    "type": "Persuasive narrative · Presentation",
+    "desc": "A persuasive narrative about why past investments can keep us committed to choices that no longer serve us.",
+    "lead": "A persuasive narrative about why past investments can keep us committed to choices that no longer serve us.",
+    "overview": "A persuasive narrative about why past investments can keep us committed to choices that no longer serve us.",
+    "role": "Figma · Research · Scriptwriting · Presentation design",
+    "process": "",
+    "outcome": "",
+    "cover": "assets/projects/catalog/sunk-final-cover.webp",
+    "url": "https://www.figma.com/design/oKJnuXUOeUOkrpiXIu2caH/Untitled",
+    "sourceUrl": "https://www.figma.com/design/oKJnuXUOeUOkrpiXIu2caH/Untitled",
+    "tools": "Figma · Research · Scriptwriting · Presentation design",
+    "sections": [
+      {
+        "label": [
+          "Audience & opening",
+          "观众与开场"
+        ],
+        "title": [
+          "Would you finish a bad $40 meal?",
+          "不好吃的 40 美元餐点，你会吃完吗？"
+        ],
+        "body": [
+          "The opening asks the audience to choose whether to finish an expensive meal. Asking the same question with a free meal separates the present experience from money already spent. Clothing and design-project examples extend the idea into familiar decisions.",
+          "开场让观众选择是否吃完一顿昂贵却不好吃的餐点。接着将同一顿餐点改成免费，把当下体验与已经花掉的钱区分开。衣服和设计作业的例子将问题延伸到熟悉的日常决定。"
+        ],
+        "media": [
+          {
+            "src": "assets/projects/catalog/sunk-final-opening.webp",
+            "caption": [
+              "The opening audience question.",
+              "开场的观众提问。"
+            ]
+          }
+        ]
+      },
+      {
+        "label": [
+          "Research & development",
+          "研究与发展"
+        ],
+        "title": [
+          "From a relatable question to a clear argument.",
+          "从有共鸣的问题，到清楚的论证。"
+        ],
+        "body": [
+          "The process records topic alternatives, a final decision, research and script development. Sunk costs are defined as money, time or effort that cannot be recovered. The argument then connects reluctance to waste, discomfort with loss and the wish to justify an earlier choice.",
+          "过程文档保留选题备选、最终决定、研究与讲稿发展。沉没成本被解释为无法收回的钱、时间或精力，随后讨论不愿浪费、难以接受损失及证明过去决定正确的心理。"
+        ],
+        "media": [
+          {
+            "src": "assets/projects/catalog/sunk-topics.webp",
+            "caption": [
+              "Topic iteration before the final direction.",
+              "确定方向之前的选题迭代。"
+            ]
+          },
+          {
+            "src": "assets/projects/catalog/sunk-decision.webp",
+            "caption": [
+              "The final topic and narrative decision.",
+              "最终主题与叙事决定。"
+            ]
+          }
+        ]
+      },
+      {
+        "label": [
+          "Visual narrative",
+          "视觉叙事"
+        ],
+        "title": [
+          "Give the spoken argument room.",
+          "给口头论证留出空间。"
+        ],
+        "body": [
+          "The presentation uses short statements, image-led examples and restrained red emphasis. The process document keeps the fuller script and slide-by-slide intentions separate from the slides shown to an audience.",
+          "演讲画面使用短句、图像例子与克制的红色强调。完整讲稿及逐页意图保留在过程文档，避免把所有说明堆到投影画面上。"
+        ],
+        "media": [
+          {
+            "src": "assets/projects/catalog/sunk-final-definition.webp",
+            "caption": [
+              "A concise definition slide.",
+              "简洁的定义页。"
+            ]
+          },
+          {
+            "src": "assets/projects/catalog/sunk-final-takeaway.webp",
+            "caption": [
+              "The takeaway connects past costs with future decisions.",
+              "用总结连接过去的投入与未来的决定。"
+            ]
+          }
+        ]
+      }
+    ],
+    "zh": {
+      "title": "沉没成本谬误",
+      "type": "说服性叙事 · 演讲",
+      "desc": "一段说服性叙事，讨论为什么过去的投入会让我们坚持已经不再合适的选择。",
+      "lead": "一段说服性叙事，讨论为什么过去的投入会让我们坚持已经不再合适的选择。",
+      "overview": "一段说服性叙事，讨论为什么过去的投入会让我们坚持已经不再合适的选择。",
+      "role": "Figma · Research · Scriptwriting · Presentation design",
+      "process": "",
+      "outcome": ""
+    },
+    "pdf": "assets/projects/catalog/sunk-process.pdf"
+  },
+  {
+    "id": "cycle-of-life",
+    "title": "The Cycle of Life",
+    "label": "The Cycle of Life",
+    "visual": "catalog",
+    "category": "creative",
+    "type": "Physical interaction · Digital storytelling",
+    "desc": "An interactive experience inspired by Rusty Lake, connecting physical objects, sound and a digital story about growth, death and rebirth.",
+    "lead": "An interactive experience inspired by Rusty Lake, connecting physical objects, sound and a digital story about growth, death and rebirth.",
+    "overview": "An interactive experience inspired by Rusty Lake, connecting physical objects, sound and a digital story about growth, death and rebirth.",
+    "role": "Makey Makey · Microphone input · Physical interaction",
+    "process": "",
+    "outcome": "",
+    "cover": "assets/projects/catalog/cycle-poster.webp",
+    "url": "#project/cycle-of-life",
+    "sourceUrl": null,
+    "tools": "Makey Makey · Microphone input · Physical interaction",
+    "sections": [
+      {
+        "label": [
+          "Concept",
+          "概念"
+        ],
+        "title": [
+          "A story you can touch.",
+          "可以触碰的故事。"
+        ],
+        "body": [
+          "Physical objects bring a narrative out of the screen and onto a tabletop. The recorded demonstration shows a fabric-covered object, visible connections and changing story imagery on the computer.",
+          "实体物件让叙事从屏幕延伸到桌面。演示中可以看到织物覆盖的物体、连接线与电脑上变化的故事画面。"
+        ],
+        "media": [
+          {
+            "src": "assets/projects/catalog/cycle-poster.webp",
+            "caption": [
+              "A frame from the original physical-interaction demonstration.",
+              "原始实体交互演示画面。"
+            ]
+          }
+        ]
+      },
+      {
+        "label": [
+          "Recorded experience",
+          "体验记录"
+        ],
+        "title": [
+          "Growth, death and a beginning again.",
+          "生长、死亡，再次开始。"
+        ],
+        "body": [
+          "The video documents the relationship between physical actions and the digital narrative. Makey Makey and microphone input form part of the interaction exploration. The recording is retained as the evidence of the working experience.",
+          "视频记录实体操作与数字叙事的关系。Makey Makey 与麦克风输入参与交互探索，以原始演示作为体验运行的证据。"
+        ],
+        "media": []
+      }
+    ],
+    "zh": {
+      "title": "生命的循环",
+      "type": "实体交互 · 数字叙事",
+      "desc": "受 Rusty Lake 启发，以实体物件、声音和数字故事连接生长、死亡与重生的交互体验。",
+      "lead": "受 Rusty Lake 启发，以实体物件、声音和数字故事连接生长、死亡与重生的交互体验。",
+      "overview": "受 Rusty Lake 启发，以实体物件、声音和数字故事连接生长、死亡与重生的交互体验。",
+      "role": "Makey Makey · Microphone input · Physical interaction",
+      "process": "",
+      "outcome": ""
+    },
+    "video": "assets/projects/catalog/cycle.mp4"
+  },
+  {
+    "id": "attention",
+    "title": "Attention",
+    "label": "Attention",
+    "visual": "catalog",
+    "category": "creative",
+    "type": "Music visualization · Motion",
+    "desc": "A music visualization built around a heart, drifting particles and a soft landscape, turning a track into a changing visual atmosphere.",
+    "lead": "A music visualization built around a heart, drifting particles and a soft landscape, turning a track into a changing visual atmosphere.",
+    "overview": "A music visualization built around a heart, drifting particles and a soft landscape, turning a track into a changing visual atmosphere.",
+    "role": "Music visualization · Motion design",
+    "process": "",
+    "outcome": "",
+    "cover": "assets/projects/catalog/attention-poster.webp",
+    "url": "#project/attention",
+    "sourceUrl": null,
+    "tools": "Music visualization · Motion design",
+    "sections": [
+      {
+        "label": [
+          "Visual language",
+          "视觉语言"
+        ],
+        "title": [
+          "A song becomes a visual world.",
+          "让歌曲成为一个视觉世界。"
+        ],
+        "body": [
+          "A central pink heart provides the visual anchor. Smaller hearts and particles spread through a pastel landscape, while the title and music-player elements frame the scene as a listening experience.",
+          "中央粉色爱心形成视觉中心。小爱心与粒子在柔和风景中散开，标题和播放器元素将场景组织成聆听体验。"
+        ],
+        "media": [
+          {
+            "src": "assets/projects/catalog/attention-poster.webp",
+            "caption": [
+              "Attention: a frame from the music-visualization recording.",
+              "Attention：音乐可视化录屏画面。"
+            ]
+          }
+        ]
+      },
+      {
+        "label": [
+          "Motion study",
+          "动态探索"
+        ],
+        "title": [
+          "Watch the composition change.",
+          "观看构图随时间变化。"
+        ],
+        "body": [
+          "The recording preserves the transitions between the full heart composition and dispersed elements. It presents the visual result over time rather than reducing a motion project to a still image.",
+          "录屏保留完整爱心构图与散开元素之间的变化，让动态作品以时间过程展示，而不只是一张静态图片。"
+        ],
+        "media": []
+      }
+    ],
+    "zh": {
+      "title": "Attention",
+      "type": "音乐可视化 · 动态视觉",
+      "desc": "围绕爱心、漂浮粒子与柔和风景展开的音乐可视化，将歌曲转化为变化的视觉氛围。",
+      "lead": "围绕爱心、漂浮粒子与柔和风景展开的音乐可视化，将歌曲转化为变化的视觉氛围。",
+      "overview": "围绕爱心、漂浮粒子与柔和风景展开的音乐可视化，将歌曲转化为变化的视觉氛围。",
+      "role": "Music visualization · Motion design",
+      "process": "",
+      "outcome": ""
+    },
+    "video": "assets/projects/catalog/attention.mp4"
+  },
+  {
+    "id": "circuits-interaction",
+    "title": "Circuits & Interaction",
+    "label": "Circuits & Interaction",
+    "visual": "catalog",
+    "category": "creative",
+    "type": "Physical computing · Interactive objects",
+    "desc": "An exploration of how simple circuits turn ordinary objects into interactive feedback, including a working pair of light-up glasses.",
+    "lead": "An exploration of how simple circuits turn ordinary objects into interactive feedback, including a working pair of light-up glasses.",
+    "overview": "An exploration of how simple circuits turn ordinary objects into interactive feedback, including a working pair of light-up glasses.",
+    "role": "Copper tape · LEDs · CR2032 · Physical prototyping",
+    "process": "",
+    "outcome": "",
+    "cover": "assets/projects/catalog/circuits-poster.webp",
+    "url": "#project/circuits-interaction",
+    "sourceUrl": null,
+    "tools": "Copper tape · LEDs · CR2032 · Physical prototyping",
+    "sections": [
+      {
+        "label": [
+          "Material interaction",
+          "材料交互"
+        ],
+        "title": [
+          "Make the circuit part of the object.",
+          "让电路成为物件的一部分。"
+        ],
+        "body": [
+          "Glow Glasses combines a handmade frame with copper tape and LEDs. The visible construction makes the connection between contact and light part of the object’s expression. The coursework also explored a Bring-Your-Pencil Reminder.",
+          "Glow Glasses 将手工镜框、铜箔胶带与 LED 结合。可见的结构让接触与发光之间的关系成为物件表达的一部分。课程探索也包含 Bring-Your-Pencil Reminder。"
+        ],
+        "media": [
+          {
+            "src": "assets/projects/catalog/circuits-poster.webp",
+            "caption": [
+              "Glow Glasses: the original physical prototype.",
+              "Glow Glasses：原始实体原型。"
+            ]
+          }
+        ]
+      },
+      {
+        "label": [
+          "Prototype demonstration",
+          "原型演示"
+        ],
+        "title": [
+          "Two sides, one visible response.",
+          "两侧结构，可见的反馈。"
+        ],
+        "body": [
+          "The original video demonstrates the glasses lighting on each side and together. It keeps the hands and the physical construction visible, so the interaction can be understood through an actual object rather than a simulated screen.",
+          "原始视频展示两侧分别与同时点亮的状态。手部操作与实体结构一直可见，让交互通过实际物件得到说明，而非屏幕模拟。"
+        ],
+        "media": []
+      }
+    ],
+    "zh": {
+      "title": "电路与交互",
+      "type": "实体计算 · 交互物件",
+      "desc": "探索简单电路如何让日常物件产生交互反馈，包括一副可以实际点亮的眼镜。",
+      "lead": "探索简单电路如何让日常物件产生交互反馈，包括一副可以实际点亮的眼镜。",
+      "overview": "探索简单电路如何让日常物件产生交互反馈，包括一副可以实际点亮的眼镜。",
+      "role": "Copper tape · LEDs · CR2032 · Physical prototyping",
+      "process": "",
+      "outcome": ""
+    },
+    "video": "assets/projects/catalog/circuits.mp4"
+  },
+  {
+    "id": "first-moon-landing",
+    "title": "First Moon Landing",
+    "label": "First Moon Landing",
+    "visual": "catalog",
+    "category": "creative",
+    "type": "3D interactive design · Motion",
+    "desc": "Beyond the Earth: a 3D Google Doodle placing the wordmark on a moon-like stage with astronauts, space and motion.",
+    "lead": "Beyond the Earth: a 3D Google Doodle placing the wordmark on a moon-like stage with astronauts, space and motion.",
+    "overview": "Beyond the Earth: a 3D Google Doodle placing the wordmark on a moon-like stage with astronauts, space and motion.",
+    "role": "Spline · Figma · 3D interaction · Motion",
+    "process": "",
+    "outcome": "",
+    "cover": "assets/projects/catalog/moon-poster.webp",
+    "url": "#project/first-moon-landing",
+    "sourceUrl": null,
+    "tools": "Spline · Figma · 3D interaction · Motion",
+    "sections": [
+      {
+        "label": [
+          "Concept & scene",
+          "概念与场景"
+        ],
+        "title": [
+          "Take the wordmark beyond Earth.",
+          "让字标走出地球。"
+        ],
+        "body": [
+          "The first moon landing becomes a setting for a Google Doodle. A curved lunar surface anchors the letters; astronauts and the star field create scale and a sense of exploration around them.",
+          "首次登月成为 Google Doodle 的场景基础。弧形月面托起字母，宇航员与星空围绕字标建立尺度感和探索氛围。"
+        ],
+        "media": [
+          {
+            "src": "assets/projects/catalog/moon-poster.webp",
+            "caption": [
+              "The moon-landing Doodle in its original Spline recording.",
+              "原始 Spline 录屏中的登月 Doodle。"
+            ]
+          }
+        ]
+      },
+      {
+        "label": [
+          "Motion & outcome",
+          "动态与成果"
+        ],
+        "title": [
+          "A small stage with a moving story.",
+          "一个有动态故事的小舞台。"
+        ],
+        "body": [
+          "The recorded scene shows the composition over time, including the astronaut figures and surrounding motion. Spline makes the typography part of a spatial scene instead of a flat commemorative illustration.",
+          "录屏展示构图随时间的变化，包括宇航员和周围的动态元素。Spline 让文字成为空间场景的一部分，而非平面的纪念插画。"
+        ],
+        "media": []
+      }
+    ],
+    "zh": {
+      "title": "首次登月",
+      "type": "3D 交互设计 · 动态视觉",
+      "desc": "Beyond the Earth：以月面、宇航员与太空构成场景，让 Google 字标进入一个动态的三维世界。",
+      "lead": "Beyond the Earth：以月面、宇航员与太空构成场景，让 Google 字标进入一个动态的三维世界。",
+      "overview": "Beyond the Earth：以月面、宇航员与太空构成场景，让 Google 字标进入一个动态的三维世界。",
+      "role": "Spline · Figma · 3D interaction · Motion",
+      "process": "",
+      "outcome": ""
+    },
+    "video": "assets/projects/catalog/moon.mp4"
+  },
+  {
+    "id": "hunger-games-ar",
+    "title": "The Hunger Games — AR",
+    "label": "The Hunger Games — AR",
+    "visual": "catalog",
+    "category": "creative",
+    "type": "Augmented reality · Spatial narrative",
+    "desc": "Hidden Meanings: a Hunger Games-inspired AR scene bringing fire, dark terrain and a suspended symbolic object into a real room.",
+    "lead": "Hidden Meanings: a Hunger Games-inspired AR scene bringing fire, dark terrain and a suspended symbolic object into a real room.",
+    "overview": "Hidden Meanings: a Hunger Games-inspired AR scene bringing fire, dark terrain and a suspended symbolic object into a real room.",
+    "role": "Augmented reality · Spatial composition",
+    "process": "",
+    "outcome": "",
+    "cover": "assets/projects/catalog/hunger-ar-poster.webp",
+    "url": "#project/hunger-games-ar",
+    "sourceUrl": null,
+    "tools": "Augmented reality · Spatial composition",
+    "sections": [
+      {
+        "label": [
+          "Spatial narrative",
+          "空间叙事"
+        ],
+        "title": [
+          "A familiar room becomes another world.",
+          "让熟悉的房间成为另一个世界。"
+        ],
+        "body": [
+          "The recorded AR view places an animated scene within a classroom. Fire and a lava-like surface establish the environment; a dark suspended form and chain-like details create a central visual focus.",
+          "AR 录屏将动态场景置于教室中。火焰和熔岩般的表面建立环境，悬挂的暗色物体与链状细节形成中央视觉焦点。"
+        ],
+        "media": [
+          {
+            "src": "assets/projects/catalog/hunger-ar-poster.webp",
+            "caption": [
+              "The AR scene recorded in a real classroom.",
+              "在真实教室中记录的 AR 场景。"
+            ]
+          }
+        ]
+      },
+      {
+        "label": [
+          "Experience recording",
+          "体验记录"
+        ],
+        "title": [
+          "Read the scene by moving around it.",
+          "通过移动观察场景。"
+        ],
+        "body": [
+          "The demonstration changes viewpoint around the spatial composition. Retaining the surrounding room makes the relationship between the augmented scene and its physical setting visible.",
+          "演示通过改变视角观察空间构图。周围房间被保留在画面中，让增强场景与实体环境之间的关系可见。"
+        ],
+        "media": []
+      }
+    ],
+    "zh": {
+      "title": "饥饿游戏 — AR",
+      "type": "增强现实 · 空间叙事",
+      "desc": "Hidden Meanings：受《饥饿游戏》启发，将火焰、暗色地形与悬挂的象征物置入真实房间的 AR 场景。",
+      "lead": "Hidden Meanings：受《饥饿游戏》启发，将火焰、暗色地形与悬挂的象征物置入真实房间的 AR 场景。",
+      "overview": "Hidden Meanings：受《饥饿游戏》启发，将火焰、暗色地形与悬挂的象征物置入真实房间的 AR 场景。",
+      "role": "Augmented reality · Spatial composition",
+      "process": "",
+      "outcome": ""
+    },
+    "video": "assets/projects/catalog/hunger-ar.mp4"
+  },
+  {
+    "id": "playtime-across-hyrule",
+    "title": "Playtime Across Hyrule",
+    "label": "Playtime Across Hyrule",
+    "visual": "catalog",
+    "category": "visual",
+    "type": "Data visualization · Tableau",
+    "desc": "A comparison of eight Zelda games that helps newcomers understand how three play styles change their time commitment.",
+    "lead": "A comparison of eight Zelda games that helps newcomers understand how three play styles change their time commitment.",
+    "overview": "A comparison of eight Zelda games that helps newcomers understand how three play styles change their time commitment.",
+    "role": "Tableau · Figma · Data preparation · Information design",
+    "process": "",
+    "outcome": "",
+    "cover": "assets/projects/catalog/zelda-final-chart.webp",
+    "url": "https://www.figma.com/design/pTJuj1Ttp3KOG2llXLoQZn/Untitled",
+    "sourceUrl": "https://www.figma.com/design/pTJuj1Ttp3KOG2llXLoQZn/Untitled",
+    "tools": "Tableau · Figma · Data preparation · Information design",
+    "sections": [
+      {
+        "label": [
+          "Question & audience",
+          "问题与受众"
+        ],
+        "title": [
+          "How much time does Hyrule need?",
+          "探索海拉鲁，需要多少时间？"
+        ],
+        "body": [
+          "For a newcomer with limited time, the longest game is not automatically the best starting point. This project uses estimated Main Story, Main + Extras and Completionist durations to make the difference between play styles visible. These are player-reported estimates, not fixed durations.",
+          "对时间有限的新玩家来说，最长的作品不一定是最合适的起点。项目用主线、主线加额外内容和全收集的预估时长呈现不同玩法的差异。这些是玩家报告的估计值，并非固定完成时间。"
+        ],
+        "media": [
+          {
+            "src": "assets/projects/catalog/zelda-data.webp",
+            "caption": [
+              "Selecting, cleaning and preparing the data.",
+              "选择、清理与准备数据。"
+            ]
+          }
+        ]
+      },
+      {
+        "label": [
+          "Chart exploration",
+          "图表探索"
+        ],
+        "title": [
+          "Three views answer different questions.",
+          "三种视图，回答不同问题。"
+        ],
+        "body": [
+          "A ranked bar chart compares overall completionist duration. A 100% stacked bar chart shows how the total is distributed across stages of completion. A highlight table supports exact comparison across games and play styles.",
+          "排序柱状图比较全收集总时长，100% 堆叠条展示完成阶段的比例，突出显示表支持不同作品与玩法之间的精确对照。"
+        ],
+        "media": [
+          {
+            "src": "assets/projects/catalog/zelda-charts.webp",
+            "caption": [
+              "The final three chart directions.",
+              "最终的三种图表方向。"
+            ]
+          }
+        ]
+      },
+      {
+        "label": [
+          "Final composition",
+          "最终构图"
+        ],
+        "title": [
+          "Comparison first, game context around it.",
+          "以比较为主，游戏语境辅助。"
+        ],
+        "body": [
+          "The final design gives the main comparison more space and uses the other charts as supporting views. The Fresh Spring palette and restrained game motifs connect the work to Zelda while keeping the data legible.",
+          "最终设计为主要比较分配更多空间，另两张图作为辅助视图。Fresh Spring 配色与克制的游戏元素连接 Zelda 主题，同时保持数据可读性。"
+        ],
+        "media": [
+          {
+            "src": "assets/projects/catalog/zelda-final-chart.webp",
+            "caption": [
+              "The final Playtime Across Hyrule infographic.",
+              "最终的海拉鲁游玩时长信息图。"
+            ]
+          },
+          {
+            "src": "assets/projects/catalog/zelda-palette.webp",
+            "caption": [
+              "The final Fresh Spring palette study.",
+              "最终 Fresh Spring 配色研究。"
+            ]
+          }
+        ]
+      }
+    ],
+    "zh": {
+      "title": "海拉鲁游玩时长",
+      "type": "数据可视化 · Tableau",
+      "desc": "比较八部《塞尔达传说》作品，帮助新玩家理解三种游玩方式对应的时间投入。",
+      "lead": "比较八部《塞尔达传说》作品，帮助新玩家理解三种游玩方式对应的时间投入。",
+      "overview": "比较八部《塞尔达传说》作品，帮助新玩家理解三种游玩方式对应的时间投入。",
+      "role": "Tableau · Figma · Data preparation · Information design",
+      "process": "",
+      "outcome": ""
+    },
+    "pdf": "assets/projects/catalog/zelda-process.pdf"
+  },
+  {
+    "id": "livchic-x7",
+    "title": "LIVCHIC X7",
+    "label": "LIVCHIC X7",
+    "visual": "catalog",
+    "category": "visual",
+    "type": "Instructional infographic · Information design",
+    "desc": "An instructional infographic explaining the parts and cold-mist workflow of a hair straightener through a product view, component guide and five steps.",
+    "lead": "An instructional infographic explaining the parts and cold-mist workflow of a hair straightener through a product view, component guide and five steps.",
+    "overview": "An instructional infographic explaining the parts and cold-mist workflow of a hair straightener through a product view, component guide and five steps.",
+    "role": "Product photography · Sketching · Figma · Information design",
+    "process": "",
+    "outcome": "",
+    "cover": "assets/projects/catalog/livchic-final-chart.webp",
+    "url": "https://www.figma.com/design/yteURdKhuOzt7YmGdyb6gR/Untitled",
+    "sourceUrl": "https://www.figma.com/design/yteURdKhuOzt7YmGdyb6gR/Untitled",
+    "tools": "Product photography · Sketching · Figma · Information design",
+    "sections": [
+      {
+        "label": [
+          "Audience & object",
+          "受众与物件"
+        ],
+        "title": [
+          "Explain what makes this tool different.",
+          "解释这个工具的特殊之处。"
+        ],
+        "body": [
+          "The target audience needs to distinguish the water tank, mist outlet, temperature controls and power state. Product photographs and component studies establish which details must remain clear in a compact instructional layout.",
+          "受众需要区分水箱、雾气出口、温度控制与电源状态。产品摄影与部件研究帮助确定紧凑操作版式中必须清楚展示的细节。"
+        ],
+        "media": [
+          {
+            "src": "assets/projects/catalog/livchic-photos.webp",
+            "caption": [
+              "Original product photography from multiple views.",
+              "从多个角度拍摄的原始产品照片。"
+            ]
+          },
+          {
+            "src": "assets/projects/catalog/livchic-components.webp",
+            "caption": [
+              "Studies of the components and their functions.",
+              "部件与功能研究。"
+            ]
+          }
+        ]
+      },
+      {
+        "label": [
+          "Sequence & layout",
+          "步骤与版式"
+        ],
+        "title": [
+          "From 1 + 5 to 1 + 1 + 5.",
+          "从 1 + 5，到 1 + 1 + 5。"
+        ],
+        "body": [
+          "The process compared different instruction themes before choosing preparation and use of the cold-mist system. Adding a separate component guide between the main object and five steps gives small controls enough space to be understood.",
+          "过程先比较不同操作主题，再选择冷雾系统的准备和使用。在产品主图与五步骤之间加入独立部件说明，让小型控制细节有足够的解释空间。"
+        ],
+        "media": [
+          {
+            "src": "assets/projects/catalog/livchic-sequence.webp",
+            "caption": [
+              "The selected five-step instruction sequence.",
+              "选定的五步骤操作顺序。"
+            ]
+          },
+          {
+            "src": "assets/projects/catalog/livchic-layout.webp",
+            "caption": [
+              "Comparing the 1 + 5 and 1 + 1 + 5 layouts.",
+              "比较 1 + 5 与 1 + 1 + 5 版式。"
+            ]
+          }
+        ]
+      },
+      {
+        "label": [
+          "Final design",
+          "最终设计"
+        ],
+        "title": [
+          "The object and the actions belong together.",
+          "将物件与操作联系起来。"
+        ],
+        "body": [
+          "A cool blue palette and labelled product illustration connect the overview with the instructions. The final infographic brings the product, component explanation and sequence into a single reading flow.",
+          "冷蓝色配色与带标签的产品插画连接产品概览和操作说明。最终信息图把主图、部件解释与步骤串成同一条阅读路径。"
+        ],
+        "media": [
+          {
+            "src": "assets/projects/catalog/livchic-final-chart.webp",
+            "caption": [
+              "The final LIVCHIC X7 infographic.",
+              "最终 LIVCHIC X7 信息图。"
+            ]
+          }
+        ]
+      }
+    ],
+    "zh": {
+      "title": "LIVCHIC X7",
+      "type": "操作信息图 · 信息设计",
+      "desc": "通过产品主视图、部件说明与五个步骤，解释冷雾直发器的构造和使用流程。",
+      "lead": "通过产品主视图、部件说明与五个步骤，解释冷雾直发器的构造和使用流程。",
+      "overview": "通过产品主视图、部件说明与五个步骤，解释冷雾直发器的构造和使用流程。",
+      "role": "Product photography · Sketching · Figma · Information design",
+      "process": "",
+      "outcome": ""
+    },
+    "pdf": "assets/projects/catalog/livchic-process.pdf"
+  },
+  {
+    "id": "freecycle",
+    "title": "Freecycle",
+    "label": "Freecycle",
+    "visual": "catalog",
+    "category": "visual",
+    "type": "Social media campaign · Visual rhetoric",
+    "desc": "Three platform-specific advertisements reposition gifting as resourcefulness, independence and stewardship.",
+    "lead": "Three platform-specific advertisements reposition gifting as resourcefulness, independence and stewardship.",
+    "overview": "Three platform-specific advertisements reposition gifting as resourcefulness, independence and stewardship.",
+    "role": "Figma · Visual rhetoric · Campaign design · Video",
+    "process": "",
+    "outcome": "",
+    "cover": "assets/projects/catalog/freecycle-linkedin.webp",
+    "url": "#project/freecycle",
+    "sourceUrl": null,
+    "tools": "Figma · Visual rhetoric · Campaign design · Video",
+    "sections": [
+      {
+        "label": [
+          "Audience & strategy",
+          "受众与策略"
+        ],
+        "title": [
+          "One audience, three reasons to care.",
+          "一个受众，三种参与理由。"
+        ],
+        "body": [
+          "The campaign centres on Jacob, a graduate student beginning life in a new city. It moves beyond the word free to address practical relocation needs, a sense of independence and the value carried by objects with a history.",
+          "活动围绕在新城市开始生活的研究生 Jacob 展开。重点从“免费”转向搬迁的实际需求、独立生活感，以及有历史的物件所承载的价值。"
+        ],
+        "media": [
+          {
+            "src": "assets/projects/catalog/freecycle-persona.webp",
+            "caption": [
+              "The audience persona and barriers.",
+              "受众画像与障碍。"
+            ]
+          },
+          {
+            "src": "assets/projects/catalog/freecycle-appeals.webp",
+            "caption": [
+              "Logos, Pathos and Ethos as complementary approaches.",
+              "Logos、Pathos 与 Ethos 三种互补方式。"
+            ]
+          }
+        ]
+      },
+      {
+        "label": [
+          "Platform design",
+          "平台设计"
+        ],
+        "title": [
+          "The message changes with the setting.",
+          "信息随平台语境调整。"
+        ],
+        "body": [
+          "LinkedIn uses Logos to frame gifting as strategic resource management. Instagram uses Pathos to connect a furnished space with a new chapter. The TikTok video uses Ethos through the idea of stewardship: the same chair, different stories.",
+          "LinkedIn 通过 Logos 将赠物呈现为资源管理；Instagram 用 Pathos 连接布置好的空间与人生新篇章；TikTok 则以“同一把椅子，不同的故事”表达 Ethos 与传承。"
+        ],
+        "media": [
+          {
+            "src": "assets/projects/catalog/freecycle-linkedin.webp",
+            "caption": [
+              "LinkedIn: The Strategic Move.",
+              "LinkedIn：The Strategic Move。"
+            ]
+          },
+          {
+            "src": "assets/projects/catalog/freecycle-instagram.webp",
+            "caption": [
+              "Instagram: A New Chapter.",
+              "Instagram：A New Chapter。"
+            ]
+          }
+        ]
+      },
+      {
+        "label": [
+          "Development",
+          "设计发展"
+        ],
+        "title": [
+          "Keep the strategy coherent, vary the expression.",
+          "策略保持一致，表达随语境变化。"
+        ],
+        "body": [
+          "The process records a move away from a generic focus on free items. The final set uses different persuasive appeals for each platform while retaining the same underlying campaign purpose.",
+          "过程记录了如何离开泛泛强调免费物品的早期想法。最终作品按平台采用不同说服方式，同时保持活动目的的一致。"
+        ],
+        "media": [
+          {
+            "src": "assets/projects/catalog/freecycle-process.webp",
+            "caption": [
+              "Initial conception and the strategic shift.",
+              "初期构思与策略转变。"
+            ]
+          }
+        ]
+      }
+    ],
+    "zh": {
+      "title": "Freecycle",
+      "type": "社交媒体活动 · 视觉修辞",
+      "desc": "以三个平台的广告，将赠物重新诠释为资源管理、独立生活与对物品的传承。",
+      "lead": "以三个平台的广告，将赠物重新诠释为资源管理、独立生活与对物品的传承。",
+      "overview": "以三个平台的广告，将赠物重新诠释为资源管理、独立生活与对物品的传承。",
+      "role": "Figma · Visual rhetoric · Campaign design · Video",
+      "process": "",
+      "outcome": ""
+    },
+    "video": "assets/projects/catalog/freecycle.mp4",
+    "pdf": "assets/projects/catalog/freecycle-process.pdf"
+  },
+  {
+    "id": "whimsical",
+    "title": "Whimsical",
+    "label": "Whimsical",
+    "visual": "catalog",
+    "category": "visual",
+    "type": "Visual rhetoric · Moodboard to interface",
+    "desc": "A playful sign-in composition translating visual associations into an imaginative world of mushrooms, clouds and unexpected scale.",
+    "lead": "A playful sign-in composition translating visual associations into an imaginative world of mushrooms, clouds and unexpected scale.",
+    "overview": "A playful sign-in composition translating visual associations into an imaginative world of mushrooms, clouds and unexpected scale.",
+    "role": "Figma · Moodboard · Visual rhetoric · Interface composition",
+    "process": "",
+    "outcome": "",
+    "cover": "assets/projects/catalog/whimsical-final.webp",
+    "url": "https://www.figma.com/design/cx5GKFhoQ0Aodau5DjV9K2/VDES25892---Project-1---Mood-Board---Final-Design",
+    "sourceUrl": "https://www.figma.com/design/cx5GKFhoQ0Aodau5DjV9K2/VDES25892---Project-1---Mood-Board---Final-Design",
+    "tools": "Figma · Moodboard · Visual rhetoric · Interface composition",
+    "sections": [
+      {
+        "label": [
+          "Visual research",
+          "视觉研究"
+        ],
+        "title": [
+          "Build the feeling before the screen.",
+          "先建立感受，再构成界面。"
+        ],
+        "body": [
+          "The research board collects imagery, texture, colour and symbolic associations. Representational and symbolic readings create a vocabulary that can be translated into the final composition.",
+          "研究板收集图像、纹理、色彩与象征联想。具象与符号层面的理解共同形成可转化为最终构图的视觉语言。"
+        ],
+        "media": [
+          {
+            "src": "assets/projects/catalog/whimsical-board.webp",
+            "caption": [
+              "The original visual-research and association board.",
+              "原始视觉研究与联想板。"
+            ]
+          }
+        ]
+      },
+      {
+        "label": [
+          "Final interface",
+          "最终界面"
+        ],
+        "title": [
+          "Let’s play.",
+          "一起玩吧。"
+        ],
+        "body": [
+          "Oversized mushrooms, floating balloons and a pastel sky give a simple sign-in form a distinct atmosphere. The interface sits within the imagined world, making the visual tone part of the first interaction.",
+          "放大的蘑菇、漂浮气球与柔和天空，让简单登录表单拥有独特氛围。界面嵌入想象世界，使视觉语气成为第一次交互的一部分。"
+        ],
+        "media": [
+          {
+            "src": "assets/projects/catalog/whimsical-final.webp",
+            "caption": [
+              "Final sign-in design from the original Figma file.",
+              "原始 Figma 文件中的最终登录设计。"
+            ]
+          }
+        ]
+      }
+    ],
+    "zh": {
+      "title": "Whimsical",
+      "type": "视觉修辞 · 从情绪板到界面",
+      "desc": "将视觉联想转化为充满蘑菇、云朵和意外尺度的幻想登录界面。",
+      "lead": "将视觉联想转化为充满蘑菇、云朵和意外尺度的幻想登录界面。",
+      "overview": "将视觉联想转化为充满蘑菇、云朵和意外尺度的幻想登录界面。",
+      "role": "Figma · Moodboard · Visual rhetoric · Interface composition",
+      "process": "",
+      "outcome": ""
+    }
+  },
+  {
+    "id": "kindle",
+    "title": "Kindle",
+    "label": "Kindle",
+    "visual": "catalog",
+    "category": "visual",
+    "type": "Logo redesign · Brand identity",
+    "desc": "Reimagining the reading experience through a Kindle identity study rooted in empathy and visual metaphor.",
+    "lead": "Reimagining the reading experience through a Kindle identity study rooted in empathy and visual metaphor.",
+    "overview": "Reimagining the reading experience through a Kindle identity study rooted in empathy and visual metaphor.",
+    "role": "Logo design · Visual metaphor · Empathy",
+    "process": "",
+    "outcome": "",
+    "cover": "assets/projects/catalog/kindle.webp",
+    "url": "#project/kindle",
+    "sourceUrl": null,
+    "tools": "Logo design · Visual metaphor · Empathy",
+    "sections": [
+      {
+        "label": [
+          "Identity concept",
+          "识别概念"
+        ],
+        "title": [
+          "A letter that opens into pages.",
+          "让字母展开成书页。"
+        ],
+        "body": [
+          "The final mark combines a prominent K with repeated curves that suggest opening pages. A blue gradient differentiates the symbol from the darker wordmark, keeping the letter and the idea of reading connected.",
+          "最终标志将显眼的 K 与重复曲线结合，形成翻开书页的联想。蓝色渐变符号与更深的字标产生区分，同时连接字母与阅读概念。"
+        ],
+        "media": [
+          {
+            "src": "assets/projects/catalog/kindle.webp",
+            "caption": [
+              "The supplied final Kindle identity artwork.",
+              "提供的最终 Kindle 标志作品。"
+            ]
+          }
+        ]
+      }
+    ],
+    "zh": {
+      "title": "Kindle",
+      "type": "标志重设计 · 品牌识别",
+      "desc": "通过以同理心与视觉隐喻为出发点的 Kindle 品牌识别研究，重新想象阅读体验。",
+      "lead": "通过以同理心与视觉隐喻为出发点的 Kindle 品牌识别研究，重新想象阅读体验。",
+      "overview": "通过以同理心与视觉隐喻为出发点的 Kindle 品牌识别研究，重新想象阅读体验。",
+      "role": "Logo design · Visual metaphor · Empathy",
+      "process": "",
+      "outcome": ""
+    }
+  },
+  {
+    "id": "hunger-games-book",
+    "title": "The Hunger Games — Book Cover",
+    "label": "The Hunger Games — Book Cover",
+    "visual": "catalog",
+    "category": "visual",
+    "type": "Book jacket · Visual metaphor",
+    "desc": "An orange-and-black jacket using a bird silhouette and crossing lines to connect the front, spine and back into one composition.",
+    "lead": "An orange-and-black jacket using a bird silhouette and crossing lines to connect the front, spine and back into one composition.",
+    "overview": "An orange-and-black jacket using a bird silhouette and crossing lines to connect the front, spine and back into one composition.",
+    "role": "Book jacket · Typography · Symbolism",
+    "process": "",
+    "outcome": "",
+    "cover": "assets/projects/catalog/hunger-cover.webp",
+    "url": "#project/hunger-games-book",
+    "sourceUrl": null,
+    "tools": "Book jacket · Typography · Symbolism",
+    "sections": [
+      {
+        "label": [
+          "Visual system",
+          "视觉系统"
+        ],
+        "title": [
+          "One image across an entire jacket.",
+          "让一个图像贯穿整张书封。"
+        ],
+        "body": [
+          "A dark bird silhouette crosses the orange field, while fine diagonal lines extend across the jacket. The contrast gives the front a clear focal point and lets the visual system continue through the spine and back.",
+          "暗色鸟类剪影横跨橙色背景，细斜线延伸至整张书封。强烈对比形成正封焦点，并让视觉系统贯穿书脊与封底。"
+        ],
+        "media": []
+      },
+      {
+        "label": [
+          "Final artwork",
+          "最终作品"
+        ],
+        "title": [
+          "Read the cover as a complete object.",
+          "把书封作为完整物件阅读。"
+        ],
+        "body": [
+          "The full supplied artwork preserves the relationship between front, spine, back and flaps. The author name, hand-drawn title treatment and back-cover quotation work within the same high-contrast composition.",
+          "完整原图保留正封、书脊、封底与勒口之间的关系。作者名、手写感标题和封底引文共同置于同一高对比构图中。"
+        ],
+        "media": [
+          {
+            "src": "assets/projects/catalog/hunger-cover.webp",
+            "caption": [
+              "The complete supplied Hunger Games book jacket.",
+              "提供的完整《饥饿游戏》书封。"
+            ]
+          }
+        ]
+      }
+    ],
+    "zh": {
+      "title": "饥饿游戏 — 书封",
+      "type": "书封设计 · 视觉隐喻",
+      "desc": "以橙黑配色、鸟类剪影与交叉线条，将正封、书脊和封底连成一体的书封设计。",
+      "lead": "以橙黑配色、鸟类剪影与交叉线条，将正封、书脊和封底连成一体的书封设计。",
+      "overview": "以橙黑配色、鸟类剪影与交叉线条，将正封、书脊和封底连成一体的书封设计。",
+      "role": "Book jacket · Typography · Symbolism",
+      "process": "",
+      "outcome": ""
+    }
+  }
+]

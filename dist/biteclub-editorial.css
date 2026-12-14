@@ -1,0 +1,114 @@
+/* BiteClub only: American retro editorial, varied spreads and deliberate hierarchy. */
+.detail[data-project=biteclub]{--case-hot:#ca3537;--case-dark:#39281f;--case-blue:#b1dce6;--case-pink:#edafbd}
+.detail[data-project=biteclub] .detail-body{max-width:1260px;padding-top:56px}
+.detail[data-project=biteclub] .detail-content{max-width:1120px}
+.detail[data-project=biteclub] .detail-body>.kicker{justify-content:flex-start;text-align:left}
+.detail[data-project=biteclub] .detail-body>#detailTitle{display:block;text-align:left;font-size:clamp(72px,11vw,148px);margin:16px 0 22px;padding:0;width:max-content;max-width:100%;line-height:1.03;color:#39281f;text-shadow:3px 4px 0 var(--yellow),5px 6px 0 var(--red);transform:rotate(-2deg)}
+.detail[data-project=biteclub] .detail-body>#detailTitle::after{width:105%;height:23px;bottom:0;left:-6px;transform:rotate(1deg);opacity:.9;background:var(--pink)}
+.detail[data-project=biteclub] .detail-body>.detail-lead{text-align:left;margin:0;max-width:610px;font-size:clamp(19px,2.2vw,28px);font-weight:600}
+.detail[data-project=biteclub] .detail-columns{margin-top:48px}
+.detail[data-project=biteclub] .detail-summary{position:relative;max-width:none;grid-template-columns:260px minmax(0,1fr);gap:40px;margin:0 0 116px;align-items:end}
+.detail[data-project=biteclub] .detail-summary #detailImage{position:relative;transform:rotate(1.5deg);z-index:1}
+.detail[data-project=biteclub] .detail-summary #detailImage::before{content:'';position:absolute;inset:-20px -22px 18px 18px;background:var(--blue);z-index:-1;transform:rotate(-3deg)}
+.detail[data-project=biteclub] .detail-summary .project-shot{max-height:none;object-fit:contain}
+.detail[data-project=biteclub] .project-quick{max-width:none;justify-self:stretch;padding:0 0 8px}
+.detail[data-project=biteclub] .project-quick dt{color:#7c292c;opacity:1;letter-spacing:.12em}
+.detail[data-project=biteclub] .project-quick dd{font-size:14px}
+.detail[data-project=biteclub] .detail-content>section:not(#d-process)::before,.detail[data-project=biteclub] .case-step::before{display:none}
+.detail[data-project=biteclub] .detail-content h3,.detail[data-project=biteclub] .detail-content .case-step h3{font-size:clamp(37px,4.7vw,64px);line-height:1.08;letter-spacing:-.045em;text-align:left;max-width:none;margin:0 0 26px}
+.detail[data-project=biteclub] .detail-content p,.detail[data-project=biteclub] .case-step>p,.detail[data-project=biteclub] .detail-content>section>p{max-width:none;text-align:left;margin:0 0 22px}
+.detail[data-project=biteclub] .case-eyebrow{text-align:left;font-size:12px;color:#7c292c;margin:0 0 18px;letter-spacing:.16em}
+.detail[data-project=biteclub] .detail-content h4{max-width:none;margin:38px 0 16px;text-align:left;font-size:21px}
+.detail[data-project=biteclub] #d-overview{display:grid;grid-template-columns:.7fr 1.3fr;gap:60px;align-items:start;margin-bottom:56px}
+.detail[data-project=biteclub] #d-overview h3{font-size:clamp(38px,4.2vw,56px)}
+.detail[data-project=biteclub] #d-overview>p{font-size:18px;line-height:1.8}
+.detail[data-project=biteclub] #d-role{max-width:850px;margin:0 0 128px;padding:24px 28px;background:var(--pink);border-left:5px solid var(--ink)}
+.detail[data-project=biteclub] #d-role h3{font:800 23px/1.2 var(--body);letter-spacing:-.02em;margin-bottom:16px}
+.detail[data-project=biteclub] #d-role .case-eyebrow{display:none}
+.detail[data-project=biteclub] #d-role p{font-size:15px;margin:0}
+.detail[data-project=biteclub] .detail-content .case-intro{text-align:left!important;max-width:640px;font:italic 600 26px/1.45 Georgia,serif;margin:0 0 78px;color:#7c292c}
+.detail[data-project=biteclub] .case-step,.detail[data-project=biteclub] .case-step:first-of-type{margin:0 0 136px}
+.detail[data-project=biteclub] .bite-origin-spread{display:grid;grid-template-columns:1fr 1fr;gap:46px;align-items:center;margin-bottom:55px}
+.detail[data-project=biteclub] .bite-origin-spread>.case-figure{transform:rotate(-2deg);margin:0}
+.detail[data-project=biteclub] .case-decision{max-width:none;margin:26px 0 0;padding:0 0 0 20px;background:transparent;font-size:17px;line-height:1.7}
+.detail[data-project=biteclub] #case-concept>.case-gallery{gap:22px;margin-top:28px}
+.detail[data-project=biteclub] #case-data{background:var(--case-blue);padding:48px 44px 40px;position:relative}
+.detail[data-project=biteclub] #case-data>h3{max-width:720px;font-size:clamp(43px,5.5vw,76px)}
+.detail[data-project=biteclub] #case-data>p{max-width:820px}
+.detail[data-project=biteclub] #case-data>.case-gallery{margin:36px 0}
+.detail[data-project=biteclub] #case-data .api-evidence{max-width:680px;margin:35px 0 20px auto}
+.detail[data-project=biteclub] #case-data .case-decision{max-width:760px;margin:0;border-color:#7c292c}
+.detail[data-project=biteclub] #case-data .case-note{font-size:12px;margin-top:20px;max-width:none}
+.detail[data-project=biteclub] .bite-flow-heading{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:end;margin-bottom:34px}
+.detail[data-project=biteclub] #case-flow h3{font-size:clamp(34px,4vw,54px);margin-bottom:0}
+.detail[data-project=biteclub] .bite-flow-heading>p{margin:0}
+.detail[data-project=biteclub] .case-journey{max-width:none;gap:18px;margin:44px 0 38px}
+.detail[data-project=biteclub] .case-journey li{font-size:17px;min-height:105px;border:2px solid var(--ink);border-radius:0;padding:22px 17px;box-shadow:5px 5px 0 var(--ink);transform:rotate(-2deg)}
+.detail[data-project=biteclub] .case-journey li:nth-child(2){transform:rotate(2deg);background:var(--blue)}
+.detail[data-project=biteclub] .case-journey li:nth-child(3){transform:rotate(-1deg);background:var(--coral)}
+.detail[data-project=biteclub] .case-journey li:nth-child(4){transform:rotate(2deg);background:var(--pink)}
+.detail[data-project=biteclub] #case-flow>.case-figure{max-width:880px;margin:36px 0 40px auto}
+.detail[data-project=biteclub] #case-flow>.case-gallery{max-width:1000px;margin-right:auto}
+.detail[data-project=biteclub] #case-interface{padding:48px 44px 42px;background:var(--case-pink)}
+.detail[data-project=biteclub] #case-interface>h3{max-width:780px}
+.detail[data-project=biteclub] #case-interface>p{max-width:840px}
+.detail[data-project=biteclub] .comparison{grid-template-columns:.78fr 1.22fr;gap:34px;align-items:center;margin-top:44px}
+.detail[data-project=biteclub] .comparison>div:first-child{transform:rotate(-1.5deg)}
+.detail[data-project=biteclub] .comparison>div:last-child{transform:rotate(1deg)}
+.detail[data-project=biteclub] .comparison h4{font-size:14px;display:inline-block;background:var(--yellow);padding:8px 12px;margin:0 0 16px;text-transform:uppercase;letter-spacing:.06em}
+.detail[data-project=biteclub] .case-mobile{grid-template-columns:1fr .4fr;gap:40px;margin-top:66px}
+.detail[data-project=biteclub] .case-palette{max-width:none;gap:0;margin-top:30px}.detail[data-project=biteclub] .case-palette span{height:90px;border-radius:0;border:0}
+.detail[data-project=biteclub] #case-constraints>h3{max-width:850px}
+.detail[data-project=biteclub] .bite-limit-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin:38px 0}
+.detail[data-project=biteclub] .bite-limit-card{padding:28px;background:#ffefc8;border-top:5px solid var(--red)}
+.detail[data-project=biteclub] .bite-limit-card:nth-child(2){background:#f4c2a8;border-color:var(--ink)}
+.detail[data-project=biteclub] .bite-limit-card h4{margin:0 0 16px}.detail[data-project=biteclub] .bite-limit-card p{margin:0}
+.detail[data-project=biteclub] #d-outcome{padding:48px 44px;background:var(--ink);color:var(--yellow);margin-bottom:0}
+.detail[data-project=biteclub] #d-outcome .case-eyebrow{color:var(--pink)}
+.detail[data-project=biteclub] #d-outcome h3{color:var(--yellow)}
+.detail[data-project=biteclub] #caseReflection{max-width:none;margin:38px 0 0}.detail[data-project=biteclub] #caseReflection h4,.detail[data-project=biteclub] #caseReflection p{max-width:none;margin-left:0}
+.detail[data-project=biteclub] #d-outcome .project-actions{justify-content:flex-start;margin-left:0}
+.detail[data-project=biteclub] #d-outcome .btn{color:var(--ink);background:var(--yellow);box-shadow:4px 4px var(--pink)}
+.detail[data-project=biteclub] #d-outcome .btn.alt{background:var(--pink)}
+@media(max-width:900px){.detail[data-project=biteclub] .detail-summary{grid-template-columns:220px minmax(0,1fr);gap:28px}.detail[data-project=biteclub] .bite-origin-spread{gap:28px}.detail[data-project=biteclub] #d-overview{gap:30px}.detail[data-project=biteclub] #case-data,.detail[data-project=biteclub] #case-interface,.detail[data-project=biteclub] #d-outcome{padding:34px 28px}.detail[data-project=biteclub] .bite-flow-heading{grid-template-columns:1fr;gap:24px}}
+@media(max-width:650px){.detail[data-project=biteclub] .detail-body{padding-top:36px}.detail[data-project=biteclub] .detail-body>#detailTitle{font-size:clamp(59px,14vw,90px)}.detail[data-project=biteclub] .detail-summary{grid-template-columns:1fr;gap:35px;margin-bottom:82px}.detail[data-project=biteclub] .detail-summary #detailImage{grid-row:1;margin:0 10px}.detail[data-project=biteclub] .detail-summary #detailImage::before{inset:-12px -10px 10px 10px}.detail[data-project=biteclub] #d-overview,.detail[data-project=biteclub] .bite-origin-spread,.detail[data-project=biteclub] .bite-limit-grid{grid-template-columns:1fr;gap:26px}.detail[data-project=biteclub] #d-role{margin-bottom:84px;padding:22px}.detail[data-project=biteclub] .case-step,.detail[data-project=biteclub] .case-step:first-of-type{margin-bottom:88px}.detail[data-project=biteclub] .detail-content h3,.detail[data-project=biteclub] .detail-content .case-step h3{font-size:35px}.detail[data-project=biteclub] #case-data>h3{font-size:43px}.detail[data-project=biteclub] #case-data,.detail[data-project=biteclub] #case-interface,.detail[data-project=biteclub] #d-outcome{padding:30px 20px}.detail[data-project=biteclub] .comparison{grid-template-columns:1fr;gap:34px}.detail[data-project=biteclub] .comparison>div{transform:none!important}.detail[data-project=biteclub] .case-journey{grid-template-columns:1fr 1fr}.detail[data-project=biteclub] .case-journey li{font-size:15px;min-height:90px}.detail[data-project=biteclub] .case-mobile{grid-template-columns:1fr}.detail[data-project=biteclub] .case-mobile .portrait-evidence{max-width:250px;margin-inline:auto}.detail[data-project=biteclub] .case-palette span{height:65px}}
+@media(min-width:651px){.detail[data-project=biteclub] #case-flow h3{font-size:clamp(28px,3.3vw,44px)}.detail[data-project=biteclub] #case-flow .case-title-line{white-space:nowrap}}
+@media(max-width:650px){.detail[data-project=biteclub] #case-flow h3{font-size:clamp(21px,5.8vw,34px)}}
+
+/* Keep the dot background; retain the three approved layout corrections. */
+.detail[data-project=biteclub] .detail-summary #detailImage,
+.detail[data-project=biteclub] .bite-origin-spread>.case-figure,
+.detail[data-project=biteclub] .comparison>div:first-child,
+.detail[data-project=biteclub] .comparison>div:last-child{transform:none}
+.detail[data-project=biteclub] .detail-summary #detailImage::before{transform:none}
+.detail[data-project=biteclub] #case-flow>.case-figure{margin:40px auto 44px}
+.detail[data-project=biteclub] #case-flow>.case-gallery{margin-inline:auto}
+.detail[data-project=biteclub] #case-data .api-evidence{margin:38px auto 22px}
+.detail[data-project=biteclub] .case-step,.detail[data-project=biteclub] .case-step:first-of-type{margin-bottom:196px}
+.detail[data-project=biteclub] #d-role{margin-bottom:166px}
+.detail[data-project=biteclub] .detail-summary{margin-bottom:154px}
+@media(max-width:900px){.detail[data-project=biteclub] .case-step,.detail[data-project=biteclub] .case-step:first-of-type{margin-bottom:158px}}
+@media(max-width:650px){.detail[data-project=biteclub] .case-step,.detail[data-project=biteclub] .case-step:first-of-type{margin-bottom:112px}.detail[data-project=biteclub] #d-role{margin-bottom:112px}.detail[data-project=biteclub] .detail-summary{margin-bottom:104px}}
+
+/* Restore the dotted editorial layout, with a softer yellow and wide separators. */
+.detail[data-project=biteclub]{--yellow:#FFE8B5;background-color:#FFE8B5}
+#detail[data-project=biteclub] .case-step{position:relative}
+#detail[data-project=biteclub] .case-step::before{content:'';display:block;position:absolute;left:0;right:0;top:-98px;width:100%;height:1px;margin:0;background:rgba(57,40,31,.36);border:0;transform:none;pointer-events:none}
+@media(max-width:900px){#detail[data-project=biteclub] .case-step::before{top:-79px}}
+@media(max-width:650px){#detail[data-project=biteclub] .case-step::before{top:-56px}}
+#detail[data-project=biteclub] #case-concept::before{top:-40px}
+/* These chapters share the page background rather than coloured panels. */
+.detail[data-project=biteclub] #case-data,
+.detail[data-project=biteclub] #case-interface,
+.detail[data-project=biteclub] #d-outcome{background:transparent;padding-inline:0;color:var(--ink)}
+.detail[data-project=biteclub] #d-outcome h3{color:var(--ink)}
+.detail[data-project=biteclub] #d-outcome .case-eyebrow{color:#7c292c}
+.detail[data-project=biteclub] #d-outcome .btn{box-shadow:4px 4px var(--ink)}
+#detail[data-project=biteclub] #d-outcome{position:relative}
+#detail[data-project=biteclub] #d-outcome::before{content:'';display:block;position:absolute;left:0;right:0;top:-72px;width:100%;height:1px;margin:0;background:rgba(57,40,31,.36);transform:none;pointer-events:none}
+/* Soften dots beneath the reading area while keeping texture at the edges. */
+.detail[data-project=biteclub]{background-image:linear-gradient(90deg,rgba(255,232,181,0) 0%,rgba(255,232,181,.18) 16%,rgba(255,232,181,.5) 32%,rgba(255,232,181,.65) 50%,rgba(255,232,181,.5) 68%,rgba(255,232,181,.18) 84%,rgba(255,232,181,0) 100%),radial-gradient(circle,rgba(90,90,90,.18) 1px,transparent 1.25px);background-size:100% 100%,17px 17px;background-repeat:no-repeat,repeat}
+/* Small decision callouts, distinct from full case-study sections. */
+.detail[data-project=biteclub] .case-decision{background:#cce6ee;color:var(--ink);border-left:5px solid #438399;padding:22px 24px;font-size:17px;line-height:1.75}
+.detail[data-project=biteclub] #case-data .case-decision{border-left-color:#438399}
+@media(max-width:650px){.detail[data-project=biteclub] .case-decision{padding:18px 20px;font-size:16px}}

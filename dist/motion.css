@@ -1,0 +1,49 @@
+@font-face{font-family:'Oleo Script Swash Caps';src:url('assets/fonts/OleoScriptSwashCaps-Bold.ttf') format('truetype');font-weight:700;font-display:swap}
+@font-face{font-family:'Bagnard Sans';src:url('assets/fonts/BagnardSans.otf') format('opentype');font-weight:400;font-display:swap}
+@font-face{font-family:'Satoshi';src:url('assets/fonts/Satoshi-Variable.woff2') format('woff2');font-weight:300 900;font-display:swap}
+@font-face{font-family:'League Gothic';src:url('assets/fonts/LeagueGothic-Regular.woff2') format('woff2');font-weight:400;font-display:swap}
+:root{--display:'Bagnard Sans','Arial',sans-serif;--art:'Oleo Script Swash Caps',Georgia,serif;--label:'League Gothic','Arial Narrow',sans-serif;--body:'Satoshi','PingFang SC','Microsoft YaHei',Arial,sans-serif;font-family:var(--body)}
+body{font-family:var(--body)}
+h1,h2,h3,.section-title,.home-about .section-title,.page-lead h1,.caption strong,.film-info h3,.postcard-meta h2{font-family:var(--display);letter-spacing:-.035em;font-weight:600}
+#detail .detail-content h3,#detail .detail-content .case-step h3{font-family:var(--display);letter-spacing:-.035em}
+#detail .detail-body>#detailTitle,.footer-title{font-family:var(--art);font-weight:700;font-style:normal}
+.header .links,.btn,.btn.alt,.all-work-link,.new-footer .btn,#detail .project-actions .btn,#detail #d-outcome .btn{font-family:var(--label);font-weight:400;font-size:21px;letter-spacing:.045em}
+.kicker,.case-eyebrow,.project-quick dt{font-family:var(--label);font-weight:400;font-size:17px;letter-spacing:.1em}
+#detail .detail-content p,.bodycopy,.section-note,.footer-copy{font-family:var(--body)}
+/* The approved orbit composition; portrait remains stationary. */
+.orbit-hero .hero-layout{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);align-items:center;gap:12px;background:transparent;min-height:590px;padding-top:48px;padding-bottom:48px;position:relative;z-index:1}
+.orbit-stage{min-width:0;display:grid;place-items:center;position:relative}
+.orbit-stage svg{width:100%;max-width:550px;height:auto;display:block;overflow:visible}
+.orbit-glyph{font-family:var(--label);font-size:18px;font-weight:400;fill:var(--red);text-anchor:middle;dominant-baseline:central}
+.orbit-front .orbit-glyph{paint-order:stroke;stroke:#F2E8CF;stroke-width:2.6px;stroke-linejoin:round}
+.orbit-back .orbit-glyph{opacity:.75}
+.hero-copy{min-width:0;position:relative;padding:30px 8px 30px 0}
+.hero-copy .pressure{background:transparent;min-height:0;padding:0;display:block;overflow:visible;touch-action:pan-y}
+.orbit-hero .hero-copy .name{display:flex;align-items:baseline;justify-content:flex-start;gap:.015em;font-family:var(--art);font-weight:700;font-size:clamp(34px,5.6vw,78px);line-height:1.35;white-space:nowrap;max-width:100%;user-select:none;margin:12px 0;letter-spacing:0;transform:none;-webkit-text-stroke:0;text-shadow:none;color:var(--red)}
+.orbit-hero .name .letter{display:inline-block;width:auto;max-width:none;font:inherit;color:inherit;margin:0;padding:0;letter-spacing:0;transform-origin:center 77%;will-change:transform;transition:transform .22s cubic-bezier(.2,.7,.25,1),-webkit-text-stroke-width .22s;transform:scale(var(--sx,1),var(--sy,1)) translateY(var(--dy,0px));-webkit-text-stroke:var(--stroke,0px) currentColor;text-shadow:none}
+.orbit-hero .name .space{display:block;width:.24em;flex:none;transform:none;font:inherit;margin:0;padding:0}
+.orbit-hero .hero-copy .eyebrow{display:block;border:0;box-shadow:none;border-radius:0;padding:0;background:transparent;font-family:var(--label);font-size:21px;letter-spacing:.055em;color:var(--ink);transform:none}
+.hero-copy p{max-width:430px;font-size:16px;line-height:1.7;margin:18px 0 26px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+.hero-actions .btn{padding:12px 20px}
+.brand{font-family:var(--art);font-style:normal}
+/* Full viewport transition panels, copied from approved V3. */
+.motion-overlay{position:fixed;inset:0;z-index:10000;pointer-events:none;visibility:hidden;overflow:hidden}
+.motion-overlay.active{visibility:visible;pointer-events:auto}
+.motion-overlay .panel{position:absolute;will-change:transform;backface-visibility:hidden}
+.motion-overlay .diagonal-plane{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-24deg);pointer-events:none}
+html.motion-arriving::after{content:'';position:fixed;inset:0;z-index:10001;background:var(--arrival-color);pointer-events:auto}
+html.motion-busy{cursor:progress}
+@media(max-width:700px){.orbit-hero .hero-layout{grid-template-columns:1fr;padding-top:30px;padding-bottom:40px;gap:0;min-height:0}.orbit-stage svg{max-width:380px}.hero-copy{text-align:center;padding:4px 0 24px}.orbit-hero .hero-copy .name{justify-content:center;font-size:clamp(32px,10vw,68px)}.hero-copy p{margin:15px auto 22px}.hero-actions{justify-content:center}.header .links{font-family:var(--label);font-size:18px}.hero-copy .eyebrow{font-size:18px}}
+@media(prefers-reduced-motion:reduce){.orbit-hero .name .letter{transition:none}.motion-overlay{display:none}html{scroll-behavior:auto!important}}
+
+/* Shared navigation colours, including the project detail header. */
+.header,.detail-bar{background:#A34840;color:#F2E8CF;border-bottom:1px solid #F2E8CF60}
+.header .links{color:#F2E8CF}
+.header .brand{background:#F2E8CF;color:#A34840;border-color:#F2E8CF}
+.header .links a::after{background:#F2E8CF}
+.header .lang,.detail-bar .back{background:#F2E8CF;color:#A34840;border:1px solid #F2E8CF;box-shadow:none}
+.detail-bar .kicker{color:#F2E8CF}
+/* Bagnard Sans is a single regular face; avoid synthetic heavy headings. */
+h1,h2,h3,.section-title,.home-about .section-title,.page-lead h1,.caption strong,.film-info h3,.postcard-meta h2,#detail .detail-content h3,#detail .detail-content .case-step h3{font-weight:400;letter-spacing:0;line-height:1.18}
+.orbit-hero .hero-copy .name{font-weight:700;line-height:1.35}
